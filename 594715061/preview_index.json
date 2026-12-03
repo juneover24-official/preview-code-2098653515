@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-03T04:03:38+00:00",
+  "updated_at": "2026-12-03T04:04:20+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -119,6 +119,13 @@
       "thumb": "土豆の露营の一天音二.bds_py_26_light_thumb.png",
       "full": "土豆の露营の一天音二.bds_py_26_light_thumb.png",
       "file_id": "b604306f2673704c62dbfe55026d9540"
+    },
+    {
+      "name": "土豆の露营の一天",
+      "file": "土豆の露营の一天音一.bds",
+      "thumb": "土豆の露营の一天音一.bds_py_26_light_thumb.png",
+      "full": "土豆の露营の一天音一.bds_py_26_light_thumb.png",
+      "file_id": "9a550c0e81e4acdbc1f909ea15d841fa"
     }
   ]
 }
