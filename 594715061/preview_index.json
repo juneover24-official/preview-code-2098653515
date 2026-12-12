@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-12T07:03:40+00:00",
+  "updated_at": "2026-12-12T07:15:21+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -193,6 +193,13 @@
       "file": "土豆の带你去玩吖音2.bds",
       "thumb": "土豆の带你去玩吖音2.bds_py_26_light_thumb.png",
       "full": "土豆の带你去玩吖音2.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "土豆の带你去玩吖",
+      "file": "土豆の带你去玩呀音2.bdi",
+      "thumb": "土豆の带你去玩呀音2.bdi_py_26_light_thumb.png",
+      "full": "土豆の带你去玩呀音2.bdi_py_26_light_thumb.png",
+      "file_id": "5744b0528c475d0ef1ef73d9411542a2"
     }
   ]
 }
