@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-23T12:03:47+00:00",
+  "updated_at": "2026-12-23T12:04:02+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -242,6 +242,12 @@
       "file": "土豆の小熊和小狗日常音二.bdi",
       "thumb": "土豆の小熊和小狗日常音二.bdi_py_26_light_thumb.png",
       "full": "土豆の小熊和小狗日常音二.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "土豆の小熊和小狗日常",
+      "file": "土豆の小熊和小狗日常音一.bds",
+      "thumb": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png",
+      "full": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png"
     }
   ]
 }
