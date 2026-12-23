@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-23T12:07:57+00:00",
+  "updated_at": "2026-12-23T12:09:34+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -233,12 +233,6 @@
     },
     {
       "name": "土豆の小熊和小狗日常",
-      "file": "土豆の小熊和小狗日常音一.bds",
-      "thumb": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png",
-      "full": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png"
-    },
-    {
-      "name": "土豆の小熊和小狗日常",
       "file": "土豆の小熊和小狗日常音一.bdi",
       "thumb": "土豆の小熊和小狗日常音一.bdi_py_26_light_thumb.png",
       "full": "土豆の小熊和小狗日常音一.bdi_py_26_light_thumb.png",
@@ -250,6 +244,13 @@
       "thumb": "土豆の小熊和小狗日常音二.bdi_py_26_light_thumb.png",
       "full": "土豆の小熊和小狗日常音二.bdi_py_26_light_thumb.png",
       "file_id": "c24ecd2ff21dbb46f95aaba23c15741c"
+    },
+    {
+      "name": "土豆の小熊和小狗日常",
+      "file": "土豆の小熊和小狗日常音一.bds",
+      "thumb": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png",
+      "full": "土豆の小熊和小狗日常音一.bds_py_26_light_thumb.png",
+      "file_id": "498aa255bb0b1441969af7ee95f827b1"
     }
   ]
 }
