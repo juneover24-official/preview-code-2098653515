@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-24T12:56:59+00:00",
+  "updated_at": "2026-12-24T12:57:10+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -284,15 +284,15 @@
     },
     {
       "name": "土豆の圣诞前夕",
-      "file": "土豆の圣诞前夕无漂音一.bdi",
-      "thumb": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png",
-      "full": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png"
-    },
-    {
-      "name": "土豆の圣诞前夕",
       "file": "土豆の圣诞前夕无漂音二.bdi",
       "thumb": "土豆の圣诞前夕无漂音二.bdi_py_26_light_thumb.png",
       "full": "土豆の圣诞前夕无漂音二.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "土豆の圣诞前夕",
+      "file": "土豆の圣诞前夕无漂音一.bdi",
+      "thumb": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png",
+      "full": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png"
     }
   ]
 }
