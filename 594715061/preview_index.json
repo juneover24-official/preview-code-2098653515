@@ -1,7 +1,7 @@
 {
   "qq_number": "2098653515",
   "group_number": "594715061",
-  "updated_at": "2026-12-26T15:49:03+00:00",
+  "updated_at": "2026-12-26T16:01:15+00:00",
   "skins": [
     {
       "name": "土豆の今日心情脆",
@@ -80,12 +80,6 @@
       "file": "土豆の缤纷大世界音二.bds",
       "thumb": "土豆の缤纷大世界音二.bds_py_26_light_thumb.png",
       "full": "土豆の缤纷大世界音二.bds_py_26_light_thumb.png"
-    },
-    {
-      "name": "土豆の缤纷大世界",
-      "file": "土豆の缤纷大世界音一.bdi",
-      "thumb": "土豆の缤纷大世界音一.bdi_py_26_light_thumb.png",
-      "full": "土豆の缤纷大世界音一.bdi_py_26_light_thumb.png"
     },
     {
       "name": "土豆の缤纷大世界",
@@ -301,6 +295,13 @@
       "thumb": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png",
       "full": "土豆の圣诞前夕无漂音一.bdi_py_26_light_thumb.png",
       "file_id": "b4e1e1b62166b67ad99eacfb0cc94fd9"
+    },
+    {
+      "name": "土豆の缤纷大世界",
+      "file": "土豆の缤纷大世界音一.bdi",
+      "thumb": "土豆の缤纷大世界音一.bdi_py_26_light_thumb.png",
+      "full": "土豆の缤纷大世界音一.bdi_py_26_light_thumb.png",
+      "file_id": "22bfb814cc405de392b452fe97c9be6f"
     }
   ]
 }
